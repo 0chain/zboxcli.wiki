@@ -52,6 +52,6 @@ Dont worry, its built fine, just rename the file to an .exe like
 
 * Locate your home folder, like \Users\<username>
 * Make a folder called .zcn
-* copy devb.yml file from zboxcli\samples\config to the new .zcn folder
+* copy one.yaml file from zboxcli\network to the new .zcn folder
 * Also move zbox.exe to that folder if desired.
 * You should now be able to run the "zbox" command and get the help menu
