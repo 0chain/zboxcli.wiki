@@ -22,7 +22,7 @@ Add Go to path (alternatively, add to .profile)
     git clone https://github.com/0chain/zboxcli.git
     cd zboxcli
     make install
-Make a .zcn folder and copy a sample yaml file that represents the dStorage network. Currently it is devb.yaml
+Make a .zcn folder and copy a sample yaml file that represents the dStorage network. Currently it is one.yaml/hero.yaml
     mkdir $HOME/.zcn
-    cp sample/config/devb.yaml $HOME/.zcn/nodes.yaml
+    cp network/one.yaml $HOME/.zcn/config.yaml
 Type ./zbox and you should see the help list appear!
