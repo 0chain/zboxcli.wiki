@@ -1,4 +1,4 @@
-# Build zbox on Linux
+## Build zbox on Linux
 
 Installing and running the Zbox in Linux requires deployment-specific dependencies to be preinstalled‌ for different distros.
 
