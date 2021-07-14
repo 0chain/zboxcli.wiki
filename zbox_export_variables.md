@@ -1,4 +1,5 @@
-We will use the following variables using the `export` command for easy demonstration of `zbox` command syntax. 
+
+The following variables are marked using the `export` command for easy demonstration of `zbox` command syntax. 
 
 ```
 export ALLOC = <your allocation ID >
