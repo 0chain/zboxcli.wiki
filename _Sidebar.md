@@ -4,11 +4,11 @@
   + [Prerequisites](Prerequisites)
   + [Installation and Configuration](zbox_install_config) 
   + [Starting zbox](zbox_start)
-  + [Creating a Simple Storage Allocation](zbox_alloc)
 - Commands
   + [Global Flags](zbox_global_flags)
   + [Export Variables](zbox_export_variables)
   + Creating and Managing Allocations
+    + [Create a Simple Storage Allocation](zbox_alloc)
     + [Create an Advanced Storage Allocation](zbox_alloc_advance)
     + [List allocations](zbox_list_allocation)
     + [Update an allocation](zbox_alloc_update)
