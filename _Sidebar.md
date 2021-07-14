@@ -4,16 +4,14 @@
   + [Prerequisites](Prerequisites)
   + [Installation and Configuration](zbox_install_config) 
   + [Starting zbox](zbox_start)
-  + [Creating a Storage Allocation](zbox_alloc)
+  + [Create a Basic Storage Allocation](zbox_alloc)
 - Commands 
   + Creating and Managing Allocations
-    + [Register a Wallet](https://github.com/0chain/zboxcli#Register)
-    + [Get detailed Allocation](https://github.com/0chain/zboxcli#Get)
-    + [Create an allocation](https://github.com/0chain/zboxcli#Create-new-allocation)
-    + [List allocations](https://github.com/0chain/zboxcli#List-allocations)
-    + [Update an allocation](https://github.com/0chain/zboxcli#Update-allocation)
-    + [Cancel allocation](https://github.com/0chain/zboxcli#Cancel-allocation)
-    + [Finalize allocation](https://github.com/0chain/zboxcli#Finalize-allocation)
+    + [Create an Advanced Storage Allocation](zbox_alloc_advance)
+    + [Update an allocation](zbox_alloc_update)
+    + [Cancel allocation](zbox_alloc_cancel)
+    + [Finalize allocation](zbox_final_allocation)
+    + [List allocations](zbox_list_allocation)
   + Uploading and Managing Files
     + [Upload a file to dStorage](https://github.com/0chain/zboxcli#Upload)
     + [Download the uploaded file from dStorage](https://github.com/0chain/zboxcli#Download)
