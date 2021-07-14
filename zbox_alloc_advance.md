@@ -35,9 +35,9 @@ Allocation created: 637191e4cc5d78c5e8f3943b96a7de6509ec7cba28fd593d302a86b4c062
 
 ```
 
-Verify the custom allocation by using `./zbox listallocations`command
+Verify the advance allocation by using `./zbox listallocations` command
 
-Output:
+In the output you should see your advance allocation listed :
 
 ```
                                  ID                                |    SIZE    |          EXPIRATION           | DATASHARDS | PARITYSHARDS | FINALIZED | CANCELED | R  PRICE | W  PRICE
@@ -47,4 +47,3 @@ Output:
 
 ```
 
-Here your custom allocation is listed with specified flags.
