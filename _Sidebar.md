@@ -4,7 +4,7 @@
   + [Prerequisites](Prerequisites)
   + [Installation and Configuration](zbox_install_config) 
   + [Starting zbox](zbox_start)
-  + [Creating your first allocation](zbox_alloc)
+  + [Creating a Storage Allocation](zbox_alloc)
 - Commands 
   + Creating and Managing Allocations
     + [Register a Wallet](https://github.com/0chain/zboxcli#Register)
