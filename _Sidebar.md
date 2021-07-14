@@ -7,15 +7,15 @@
 - Commands 
   + Creating and Managing Allocations
     + [Register a Wallet](https://github.com/0chain/zboxcli#Register)
-  + [Get detailed Allocation](https://github.com/0chain/zboxcli#Get)
-  + [Create an allocation](https://github.com/0chain/zboxcli#Create-new-allocation)
-  + [List allocations](https://github.com/0chain/zboxcli#List-allocations)
-  + [Update an allocation](https://github.com/0chain/zboxcli#Update-allocation)
-  + [Cancel allocation](https://github.com/0chain/zboxcli#Cancel-allocation)
-  + [Finalize allocation](https://github.com/0chain/zboxcli#Finalize-allocation)
-- Uploading and Managing Files
-  + [Upload a file to dStorage](https://github.com/0chain/zboxcli#Upload)
-  + [Download the uploaded file from dStorage](https://github.com/0chain/zboxcli#Download)
+    + [Get detailed Allocation](https://github.com/0chain/zboxcli#Get)
+    + [Create an allocation](https://github.com/0chain/zboxcli#Create-new-allocation)
+    + [List allocations](https://github.com/0chain/zboxcli#List-allocations)
+    + [Update an allocation](https://github.com/0chain/zboxcli#Update-allocation)
+    + [Cancel allocation](https://github.com/0chain/zboxcli#Cancel-allocation)
+    + [Finalize allocation](https://github.com/0chain/zboxcli#Finalize-allocation)
+  + Uploading and Managing Files
+    + [Upload a file to dStorage](https://github.com/0chain/zboxcli#Upload)
+    + [Download the uploaded file from dStorage](https://github.com/0chain/zboxcli#Download)
   + [Update the uploaded file on dStorage](https://github.com/0chain/zboxcli#Update)
   + [Delete the uploaded file on dStorage](https://github.com/0chain/zboxcli#Delete)
   + [List the uploaded files and folders](https://github.com/0chain/zboxcli#List)
