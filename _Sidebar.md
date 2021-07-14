@@ -8,10 +8,10 @@
 - Commands 
   + Creating and Managing Allocations
     + [Create an Advanced Storage Allocation](zbox_alloc_advance)
+    + [List allocations](zbox_list_allocation)
     + [Update an allocation](zbox_alloc_update)
     + [Cancel allocation](zbox_alloc_cancel)
     + [Finalize allocation](zbox_final_allocation)
-    + [List allocations](zbox_list_allocation)
   + Uploading and Managing Files
     + [Upload a file to dStorage](https://github.com/0chain/zboxcli#Upload)
     + [Download the uploaded file from dStorage](https://github.com/0chain/zboxcli#Download)
@@ -28,11 +28,11 @@
     + [Get upload cost](https://github.com/0chain/zboxcli#Upload-cost)
   + Advanced Features
     + [Repair a file on dStorage](https://github.com/0chain/zboxcli#Repair)
-    + [Sync your local folder to remote](https://github.com/0chain/zboxcli#Sync)
+    + [Sync your local folder to dStorage](https://github.com/0chain/zboxcli#Sync)
     + [Share the uploaded file on dStorage](https://github.com/0chain/zboxcli#Share)
     + [Add Collaborator for a file](https://github.com/0chain/zboxcli#Add-collaborator)
     + [Remove Collaborator for a file](https://github.com/0chain/zboxcli#Delete-collaborator)
-    + [Video Streaming](https://github.com/0chain/zboxcli#Streaming)
+    + [Video Streaming](zbox_video_streaming)
   + Locking and unlocking tokens    
     + [Get wallet information](https://github.com/0chain/zboxcli#Get-wallet)
     + [Challenge pool information](https://github.com/0chain/zboxcli#Challenge-pool-information)
