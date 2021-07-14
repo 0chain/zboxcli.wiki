@@ -4,7 +4,7 @@
   + [Prerequisites](Prerequisites)
   + [Installation and Configuration](zbox_install_config) 
   + [Starting zbox](zbox_start)
-  + [Create a Basic Storage Allocation](zbox_alloc)
+  + [Creating a Simple Storage Allocation](zbox_alloc)
 - Commands 
   + Creating and Managing Allocations
     + [Create an Advanced Storage Allocation](zbox_alloc_advance)
