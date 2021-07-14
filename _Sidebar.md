@@ -6,8 +6,8 @@
   + [Starting zbox](zbox_start)
   + [Creating a Simple Storage Allocation](zbox_alloc)
 - Commands
-  + Export Variables
-  + Global Flags
+  + Global Flags(zbox_global_flags)
+  + Export Variables(zbox_export_variables)
   + Creating and Managing Allocations
     + [Create an Advanced Storage Allocation](zbox_alloc_advance)
     + [List allocations](zbox_list_allocation)
