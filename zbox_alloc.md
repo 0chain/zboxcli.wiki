@@ -130,7 +130,7 @@ Here allocation ID is `fd642333e6fbe484108485e1d71c3f8ad781b049fe5eb98dd8bf1a09c
 
 If you are not able to create allocation and getting errors, check error causes in [Help and Troubleshooting Section](Community).
 
-##List Allocation
+## List Allocation
 
 1. Verify the created allocation using the command
 
