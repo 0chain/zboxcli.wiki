@@ -4,7 +4,7 @@
   + [Prerequisites](Prerequisites)
   + [Installation and Configuration](zbox_install_config) 
   + [Starting zbox](zbox_start)
-- Creating and Managing Allocations()
+- Creating and Managing Allocations
   + [Register a Wallet](https://github.com/0chain/zboxcli#Register)
   + [Get detailed Allocation](https://github.com/0chain/zboxcli#Get)
   + [Create an allocation](https://github.com/0chain/zboxcli#Create-new-allocation)
@@ -12,7 +12,7 @@
   + [Update an allocation](https://github.com/0chain/zboxcli#Update-allocation)
   + [Cancel allocation](https://github.com/0chain/zboxcli#Cancel-allocation)
   + [Finalize allocation](https://github.com/0chain/zboxcli#Finalize-allocation)
-- Uploading and Managing Files()
+- Uploading and Managing Files
   + [Upload a file to dStorage](https://github.com/0chain/zboxcli#Upload)
   + [Download the uploaded file from dStorage](https://github.com/0chain/zboxcli#Download)
   + [Update the uploaded file on dStorage](https://github.com/0chain/zboxcli#Update)
@@ -26,14 +26,14 @@
   + [Update file attributes](https://github.com/0chain/zboxcli#Update-file-attributes)
   + [Get download cost](https://github.com/0chain/zboxcli#Download-cost)
   + [Get upload cost](https://github.com/0chain/zboxcli#Upload-cost)
-- Advanced Features()
+- Advanced Features
   + [Repair a file on dStorage](https://github.com/0chain/zboxcli#Repair)
   + [Sync your local folder to remote](https://github.com/0chain/zboxcli#Sync)
   + [Share the uploaded file on dStorage](https://github.com/0chain/zboxcli#Share)
   + [Add Collaborator for a file](https://github.com/0chain/zboxcli#Add-collaborator)
   + [Remove Collaborator for a file](https://github.com/0chain/zboxcli#Delete-collaborator)
   + [Video Streaming](https://github.com/0chain/zboxcli#Streaming)
-- Locking and unlocking tokens()    
+- Locking and unlocking tokens    
   + [Get wallet information](https://github.com/0chain/zboxcli#Get-wallet)
   + [Challenge pool information](https://github.com/0chain/zboxcli#Challenge-pool-information)
   + [Create read pool if not exists](https://github.com/0chain/zboxcli#Create-read-pool)
@@ -48,7 +48,7 @@
   + [Unlock tokens from expired stake pool](https://github.com/0chain/zboxcli#Unlock-tokens-from-stake-pool)
   + [Stake pools info of current user](https://github.com/0chain/zboxcli#Stake-pools-info-of-current-user)
   + [Pay interests](https://github.com/0chain/zboxcli#Pay-interests)
-- zbox Configuration info()
+- zbox Configuration info
   + [Storage SC configurations](https://github.com/0chain/zboxcli#Storage-SC-configurations)
   + [List blobbers](https://github.com/0chain/zboxcli#List-blobbers)
   + [Detail blobber information](https://github.com/0chain/zboxcli#Detailed-blobber-information)
