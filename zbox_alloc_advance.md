@@ -1,6 +1,8 @@
 ## Advance Allocation
 
-Creating a custom allocation requires execution of `./zbox newallocation` command with customized parameters such as data, parity shards, preferred blobbers, and update allocation for size or expiry.
+Creating an advance allocation requires the execution of `./zbox newallocation` command with customized parameters such as data, parity shards, preferred blobbers, and update allocation for size or expiry.
+
+If you are creating your first allocation we recommend you read the [Create a Simple Storage Allocation](zbox_alloc) page before proceeding further . It contains all the prerequisite steps for creating your first allocation.
 
 Parameters can be seen by typing `./zbox newallocation --help`
 
