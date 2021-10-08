@@ -1,4 +1,28 @@
-### How to build on Windows
+## How to build on Windows
+
+### Install tools via [chocolatey](https://chocolatey.org/install)
+* run [administrative shell]9https://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/)
+* run command to install chocolatey 
+```
+Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
+```
+* open new [administrative shell]9https://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/)
+* inttall git 
+```
+choco install git
+```
+* install make 
+```
+choco install make
+```
+* install MinGW 
+```
+choco install mingw --version=8.1.0
+```
+* open `git bash`, and cd zboxcli && make install
+
+
+### install tools without chocolatey
 Windows 64bit (tested with Windows 10)
 #### Make (e.g. gnuwin32 on sourceforge)
 * Install executables make3.8.1 binary & make3.8.1 dependencies
