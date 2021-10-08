@@ -19,6 +19,11 @@ choco install make
 ```
 choco install mingw --version=8.1.0
 ```
+* install golang
+```
+choco install golang
+```
+
 * open `git bash`, and cd zboxcli && make install
 
 
