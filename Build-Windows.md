@@ -17,7 +17,7 @@ choco install make
 ```
 * install MinGW 
 ```
-choco install mingw --version=8.1.0
+choco install mingw
 ```
 * install golang
 ```
