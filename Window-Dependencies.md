@@ -1,6 +1,6 @@
 ## Window Dependencies
 
-1. Install Chocolatey package manager for Windows .Instructions can be found[[ here ](https://chocolatey.org/install)](https://chocolatey.org/install).
+1. Install Chocolatey package manager for Windows.Instructions can be found [here](https://chocolatey.org/install).
 
 2. Install git via chocolatey
 
@@ -21,5 +21,5 @@ choco install make
    choco install mingw
 
 ```
-5. Install git bash for windows. Instructions can be found [[here](https://git-scm.com/download/win)](https://git-scm.com/download/win).
+5. Install git bash for windows. Instructions can be found [here](https://git-scm.com/download/win)
 
