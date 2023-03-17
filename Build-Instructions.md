@@ -6,7 +6,7 @@ To properly build components, you must have a Machine setup with the following r
 
   - Linux (Ubuntu Preferred) Version: 20.04 and Above 
   - Mac(Apple Silicon or Intel) Version: Big Sur and Above 
-  - Windows : Build Instructions for Windows can be found [here](https://github.com/0chain/zboxcli/wiki/Windows-Build)
+  - Windows : Build Instructions for Windows can be found [here](https://github.com/0chain/zboxcli/wiki/Build-Windows#how-to-build-on-windows)
   - 4 vCPU, 8 Gb Memory at minimum
   - 5 GB of space minimum for zbox build components and storage allocation.
 
