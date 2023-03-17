@@ -6,7 +6,7 @@ To properly build components, you must have a Machine setup with the following r
 
   - Linux (Ubuntu Preferred) Version: 20.04 and Above 
   - Mac(Apple Silicon or Intel) Version: Big Sur and Above 
-  - Windows : Before proceeding ,install dependencies from [here](https://github.com/0chain/zboxcli/wiki/Window-Dependencies)
+  - Windows : Build Instructions for Windows can be found [here](https://github.com/0chain/zboxcli/wiki/Windows-Build)
   - 4 vCPU, 8 Gb Memory at minimum
   - 5 GB of space minimum for zbox build components and storage allocation.
 
@@ -16,9 +16,9 @@ Installing and running the Zbox requires deployment-specific dependencies to be 
 
 #### Go Binaries
 
-Installation instructions for Mac, Linux, and Windows can be found[ here](https://go.dev/doc/install).
+Installation instructions for Mac, Linux can be found [here](https://go.dev/doc/install).
 
-#### Build-Essential 
+#### Build-Essential  (Not Required for Mac )
 
 The build-essential package is required to build and make the Zbox application. It includes the necessary GCC/g++ compilers and other essential critical libraries and utilities.
 
@@ -35,7 +35,7 @@ sudo apt-get install build-essential
 ```
 
 
-#### Git
+#### Git    (Not Required for Mac)
 
 Git is required to retrieve and clone the Zbox repository. Install Git by using the command
 
@@ -64,7 +64,7 @@ make install
 
 ### Configure Zbox network
 
-Configuration for the Züs network by default is stored in `network/one.yaml` file of the zbox github repo which we will copy to a new `config.yaml` file in our local system . The config.yaml file and all the other Zbox component information will be stored in a `.zcn` folder located in the home directory of the file system.
+Configuration for the Züs network by default is stored in `network/config.yaml` file of the zbox github repo which we will copy to a new `config.yaml` file in our local system . The config.yaml file and all the other Zbox component information will be stored in a `.zcn` folder located in the home directory of the file system.
 
 1. Make a new .zcn folder in the home Linux directory using
 
@@ -73,10 +73,10 @@ mkdir $HOME/.zcn
 ```
 
 
-2. Copy the content from one.yaml to a new config.yaml file using
+2. Copy the content from config.yaml to a new config.yaml file using
 
 ```
-cp network/one.yaml $HOME/.zcn/config.yaml
+cp network/config.yaml $HOME/.zcn/config.yaml
 ```
 
 
@@ -110,9 +110,6 @@ query_sleep_time: 5
 Zbox connects to the Züs network using the `block_worker` field. These network details are automatically fetched from the blockWorker's network API. Preferred Blobbers are also present which you can uncomment for using specified storage providers for handling your files.
 
 
-
-
-
 ### Starting Zbox
 
 Start the Zbox by navigating back to the zboxcli directory using
@@ -121,12 +118,11 @@ Start the Zbox by navigating back to the zboxcli directory using
 cd zboxcli
 ```
 
-
 and type
 ```
 ./zbox
 ```
 
 
-On a successful run you will see a help section:
+On a successful run you will see a help section
 
