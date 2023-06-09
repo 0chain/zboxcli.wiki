@@ -3,21 +3,14 @@
 
 Windows 64bit (tested with Windows 11)
 
-1. Install go for windows from [here](https://go.dev/doc/install)
+1. Download the latest windows zboxcli archive `zbox-windows.zip` release from [here](https://github.com/0chain/zboxcli/releases/latest).
 
-2. Install git bash for windows. Instructions can be found [here](https://git-scm.com/download/win).
+2. Extract the executable `zbox.exe` from `zbox-windows.zip`.
 
-3. Install TDM-GCC for Windows from [here](https://github.com/jmeubank/tdm-gcc/releases/download/v10.3.0-tdm64-2/tdm64-gcc-10.3.0-2.exe).
+3. Make a .zcn folder and copy [config.yaml](https://github.com/0chain/zboxcli/blob/staging/network/config.yaml) file that represents the dStorage network.
 
-4. Now to build zboxcli on Windows. Open Git Bash and clone repo.
-```
-git clone https://github.com/0chain/zboxcli.git
-cd zboxcli
-make install
-```
-5. Make a .zcn folder and copy config.yaml file that represents the dStorage network.
 ```
 mkdir $HOME/.zcn
 cp network/config.yaml $HOME/.zcn/config.yaml
 ```
-Type ./zbox and you should see the help list appear!
+4. Now run the executable `zbox.exe` in Windows Command Prompt and you should see the help list appear!
