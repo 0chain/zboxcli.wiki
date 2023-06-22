@@ -3,14 +3,39 @@
 
 Windows 64bit (tested with Windows 11)
 
-1. Download the latest windows zboxcli archive `zbox-windows.zip` release from [here](https://github.com/0chain/zboxcli/releases/latest).
-
-2. Extract the executable `zbox.exe` from `zbox-windows.zip`.
-
-3. Make a .zcn folder and copy [config.yaml](https://github.com/0chain/zboxcli/blob/staging/network/config.yaml) file that represents the dStorage network.
-
+1. Installing msys2 from [here](https://github.com/msys2/msys2-installer/releases/download/2023-05-26/msys2-x86_64-20230526.exe).
+2. Open MSYS2 MINGW64 shell.
+3. Install the following libraries:
 ```
-mkdir $HOME/.zcn
-cp network/config.yaml $HOME/.zcn/config.yaml
+pacman -S base-devel git gcc make
 ```
-4. Now run the executable `zbox.exe` in Windows Command Prompt and you should see the help list appear!
+4. Install clang 
+```
+pacman -S  mingw-w64-x86_64-clang
+```
+5. Install go for mingw64 
+```
+pacman -S mingw-w64-x86_64-go
+```
+Note : Restart mingw64 shell for Go to make changes.
+
+6. Clone zboxcli
+```
+git clone https://github.com/0chain/zboxcli.git
+```
+7. Navigate to zboxcli and run the following command :
+```
+make install
+```
+8. Download necessary dll files as zip from [here](https://github.com/0chain/zboxcli/files/11840033/windows.dll.s.zip). 
+
+9. Unzip and copy dll's to zboxcli directory. The zboxcli directory will be available at the following path `
+C:\msys64\home\<windows_username>\zboxcli` if cloned under mingw64 shell.
+
+10. Now run the `./zbox` command under zboxcli directory the help list will appear.
+
+
+
+
+
+
