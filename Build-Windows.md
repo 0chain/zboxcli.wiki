@@ -32,7 +32,7 @@ make install
 9. Unzip and copy dll's to zboxcli directory. The zboxcli directory will be available at the following path `
 C:\msys64\home\<windows_username>\zboxcli` if cloned under mingw64 shell.
 
-10. Now run the `./zbox` command under zboxcli directory the help list will appear.
+10. Now run the `./zbox` command under zboxcli directory and the help list will appear.
 
 
 
