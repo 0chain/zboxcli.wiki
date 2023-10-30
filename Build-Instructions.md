@@ -71,7 +71,7 @@ Configuration for the Züs network by default is stored in `network/config.yaml`
 ```
 mkdir $HOME/.zcn
 ```
-
+Note: For windows create a  folder named .zcn at `C:\Users\<windows_username>`path.
 
 2. Copy the content from config.yaml to a new config.yaml file using
 
