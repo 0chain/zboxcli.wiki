@@ -48,10 +48,6 @@ unzip windows.dll.s.zip
 ![zbox file rename](https://github.com/0chain/zboxcli/assets/65766301/ad56d40d-6401-4c74-a80a-563220d5773c)
 
 
-
-9. Now open Windows Powershell and navigate to zboxcli directory(C:\msys64\home\<your_windows_username>\zboxcli) run the `./zbox` command and the help list will appear. See the screenshot below for reference:
+9. Launch Windows PowerShell and navigate to the zboxcli directory (typically located at C:\msys64\home<your_windows_username>\zboxcli). Execute the ./zbox command to display the comprehensive help list. Refer to the screenshot below for help:
 
 ![powershell](https://github.com/0chain/zboxcli/assets/65766301/f48ac6b4-4f53-4046-8c5f-ce19c47537f9)
-
-
-
