@@ -1,4 +1,4 @@
-## Build zbox on Linux/Mac
+## Build zbox on Linux/Mac/Windows
 
 ### System requirements
 
