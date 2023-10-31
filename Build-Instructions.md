@@ -13,15 +13,13 @@ To properly build components, you must have a machine with the following require
 
 Installing and running the Zbox requires deployment-specific dependencies to be preinstalled‌
 
-#### Go Binaries
+#### Go 
 
-Installation instructions for Mac, and Linux can be found [here](https://go.dev/doc/install).
+Go for Mac and Linux can be downloaded from [here](https://go.dev/dl/).
 
 #### Build-Essential  (Not Required for Mac)
 
-The build-essential package is required to build and make the Zbox application. It includes the necessary GCC/g++ compilers and other essential critical libraries and utilities.
-
-Run apt update command to update the packages
+The build-essential package is required to build and make the Zbox application. It includes the necessary GCC/g++ compilers and other essential critical libraries and utilities. Open terminal and run apt update command to update the packages
 
 ```
 sudo apt update
@@ -36,7 +34,7 @@ sudo apt-get install build-essential
 
 #### Git    (Not Required for Mac)
 
-Git is required to retrieve and clone the Zbox repository. Install Git by using the command
+Git is required to retrieve and clone the zbox repository. Install Git by using the command
 
 ```
 sudo apt install git
@@ -65,14 +63,15 @@ make install
 
 Configuration for the Züs network by default is stored in `network/config.yaml` file of the zbox github repo which we will copy to a new `config.yaml` file in our local system . The config.yaml file and all the other Zbox component information will be stored in a `.zcn` folder located in the home directory of the file system.
 
-1. Make a new .zcn folder in the home Linux directory using
+1. Make a new .zcn folder in the home Linux and Mac directory using
 
 ```
 mkdir $HOME/.zcn
 ```
+
 Note: For windows create a  folder named .zcn at `C:\Users\<windows_username>`path.
 
-2. Copy the content from config.yaml to a new config.yaml file using
+2. Copy contents of config.yaml from zboxcli repo network directory to a new config.yaml file using the command below:
 
 ```
 cp network/config.yaml $HOME/.zcn/config.yaml
@@ -82,13 +81,9 @@ cp network/config.yaml $HOME/.zcn/config.yaml
 3. To verify whether the config.yaml exists and network configuration is stored properly. Check the config.yaml details using the command
 
 ```
-nano config.yaml
+cat config.yaml
 ```
-
-
-4. Open the `config.yaml` file located at `$HOME/.zcn` path of your system.
-
-```
+Response:
 ---
 block_worker: https://demo.zus.network/dns
 signature_scheme: bls0chain
