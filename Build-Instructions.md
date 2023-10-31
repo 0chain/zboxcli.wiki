@@ -11,15 +11,14 @@ To properly build components, you must have a machine with the following require
 
 ### Prerequisites
 
-Installing and running the Zbox requires deployment-specific dependencies to be preinstalled‌
-
 #### Go 
 
-Go for Mac and Linux can be downloaded from [here](https://go.dev/dl/).
+Go for Mac and Linux can be downloaded from [here](https://go.dev/dl/). After downloading a binary release suitable for your operating system, please follow the [installation instructions](https://go.dev/doc/install).
+
 
 #### Build-Essential  (Not Required for Mac)
 
-The build-essential package is required to build and make the Zbox application. It includes the necessary GCC/g++ compilers and other essential critical libraries and utilities. Open terminal and run apt update command to update the packages
+The build-essential package is required to build and make the Zbox application. Open the terminal and run the command below to update the packages:
 
 ```
 sudo apt update
@@ -34,7 +33,7 @@ sudo apt-get install build-essential
 
 #### Git    (Not Required for Mac)
 
-Git is required to retrieve and clone the zbox repository. Install Git by using the command
+Git is required to retrieve and clone the zbox repository. Install Git by using the command below:
 
 ```
 sudo apt install git
@@ -53,7 +52,7 @@ git clone https://github.com/0chain/zboxcli.git
 ```
 cd zboxcli
 ```
-3. Use the make install command to compile the source code .
+3. Use the make install command to compile the source code.
 
 ```
 make install
@@ -61,9 +60,10 @@ make install
 
 ### Configure Zbox network
 
-Configuration for the Züs network by default is stored in `network/config.yaml` file of the zbox github repo which we will copy to a new `config.yaml` file in our local system . The config.yaml file and all the other Zbox component information will be stored in a `.zcn` folder located in the home directory of the file system.
+Configuration for the Züs network by default is stored in `network/config.yaml` file of the zbox github repo which we will copy to a new `config.yaml` file in our local system. 
+The config.yaml file and all the other zbox component information will be stored in a `.zcn` folder located in the home directory of the file system.
 
-1. Make a new .zcn folder in the home Linux and Mac directory using
+1. Open terminal and make a new .zcn folder in the home linux and mac directory using the command below:
 
 ```
 mkdir $HOME/.zcn
@@ -83,7 +83,9 @@ cp network/config.yaml $HOME/.zcn/config.yaml
 ```
 cat config.yaml
 ```
+
 Response:
+```
 ---
 block_worker: https://demo.zus.network/dns
 signature_scheme: bls0chain
@@ -97,7 +99,6 @@ query_sleep_time: 5
 #   - http://one.devnet-0chain.net:31051
 #   - http://one.devnet-0chain.net:31052
 #   - http://one.devnet-0chain.net:31053
-
 
 ```
 
