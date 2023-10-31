@@ -69,7 +69,7 @@ and type
 ./zbox
 ```
 
-When you execute the `./zbox` command in the terminal without any arguments, it will display a comprehensive list of all available commands along with the global flags. For the functionality of a particular command, refer to the [commands](#commands) section.
+When you execute the `./zbox` command in the terminal without any arguments, it will display a comprehensive list of all available commands along with the global flags.
 
 ```
 Usage:
