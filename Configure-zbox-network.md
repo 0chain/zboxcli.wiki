@@ -1,5 +1,3 @@
-### Configure Zbox network
-
 Configuration for the Züs network by default is stored in `network/config.yaml` file of the zbox github repo which we will copy to a new `config.yaml` file in our local system. 
 The config.yaml file and all the other zbox component information will be stored in a `.zcn` folder located in the home directory of the file system.
 
