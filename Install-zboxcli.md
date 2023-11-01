@@ -64,19 +64,13 @@ Available Commands:
 ### macOS Installation
 
 1. Download the latest mac zboxcli archive release from [here](https://github.com/0chain/zboxcli/releases/latest).
-2. Open terminal and extract the downloaded archive to a specified directory using the commands below:
+2. Open terminal and extract the downloaded archive to a directory using the command below:
 
 ```
 sudo tar -xzf zbox-macos.tar.gz --directory /usr/local/bin
 ```
 
-3. Provide execution privileges to the executable.
-
-```
-chmod +x /usr/local/bin/zwallet
-```
-
-4. Navigate to extracted directory path .
+3. Navigate to extracted directory path .
 
 ```
 cd /usr/local/bin
