@@ -15,13 +15,13 @@ Get started with zboxcli quickly with the installation steps described below.
 sudo tar -xzf zbox-linux.tar.gz --directory /usr/local/bin
 ```
 
-3. Navigate to the extracted directory path;
+3. Navigate to the extracted directory path:
 
 ```
 cd /usr/local/bin
 ```
 
-5. Run the zbox executable type by using the command below.
+4. Run the zbox executable type by using the command below.
 
 ```
 ./zbox
@@ -76,7 +76,7 @@ sudo tar -xzf zbox-macos.tar.gz --directory /usr/local/bin
 cd /usr/local/bin
 ```
 
-5. Run the zbox executable using the command below.
+4. Run the zbox executable using the command below.
 
 ```
 ./zbox
