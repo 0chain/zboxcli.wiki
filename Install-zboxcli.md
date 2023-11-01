@@ -12,16 +12,10 @@ Get started with zboxcli quickly with the installation steps described below.
 2. Open terminal and extract the downloaded archive to a specified directory using the command below.
 
 ```
-tar -xzf zbox-linux.tar.gz --directory /usr/local/bin
+sudo tar -xzf zbox-linux.tar.gz --directory /usr/local/bin
 ```
 
-3. Provide execution privileges to the zbox executable.
-
-```
-chmod +x /usr/local/bin/zbox
-```
-
-4\. Navigate to the extracted directory path&#x20;
+3. Navigate to the extracted directory path;
 
 ```
 cd /usr/local/bin
