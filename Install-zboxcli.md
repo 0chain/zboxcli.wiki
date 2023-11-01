@@ -18,7 +18,7 @@ tar -xzf zbox-linux.tar.gz --directory /usr/local/bin
 3. Provide execution privileges to the zbox executable.
 
 ```
-chmod +x /usr/local/bin/zboxx
+chmod +x /usr/local/bin/zbox
 ```
 
 4\. Navigate to the extracted directory path&#x20;
