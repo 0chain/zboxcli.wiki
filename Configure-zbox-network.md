@@ -47,7 +47,7 @@ Zbox connects to the Züs network using the `block_worker` field. These network 
 
 ### Use custom miner/sharder
 
-As indicated in the build guides above, a ./zcn folder is created specifically for storing configuration files used by zboxcli. Below is a sample network configuration file.
+A ./zcn folder is created specifically for storing configuration files used by zboxcli. Below is a sample network configuration file.
 
 ```
   ---
