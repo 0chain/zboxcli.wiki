@@ -70,19 +70,25 @@ Available Commands:
 sudo tar -xzf zbox-macos.tar.gz --directory /usr/local/bin
 ```
 
-3. Navigate to extracted directory path .
+3. Provide execution privileges to the executable.
+
+```
+chmod +x /usr/local/bin/zwallet
+```
+
+4. Navigate to extracted directory path .
 
 ```
 cd /usr/local/bin
 ```
 
-4. Run the zbox executable using the command below.
+5. Run the zbox executable using the command below.
 
 ```
 ./zbox
 ```
 
-On successful installation you will see a help section :
+On successful installation, you will see a help section :
 
 ```
 zbox is a decentralized storage application written on the 0Chain platform.
