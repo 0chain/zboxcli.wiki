@@ -76,7 +76,7 @@ sudo tar -xzf zbox-macos.tar.gz --directory /usr/local/bin
 cd /usr/local/bin
 ```
 
-5. Run the zbox executable using the command below.
+4. Run the zbox executable using the command below.
 
 ```
 ./zbox
