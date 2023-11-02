@@ -2,7 +2,7 @@
 Get started with the installation steps described below.
 
 - [Linux Installation](https://github.com/0chain/zboxcli/wiki/Install-zboxcli#linux-installation)
-- [macOS Installation](https://github.com/0chain/zboxcli/wiki/Install-zboxcli#windows-installation)
+- [macOS Installation](https://github.com/0chain/zboxcli/wiki/Install-zboxcli#macos-installation)
 - [Windows Installation](https://github.com/0chain/zboxcli/wiki/Install-zboxcli#windows-installation)
 
 
