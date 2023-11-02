@@ -8,7 +8,10 @@ Get started with the installation steps described below.
 
 ### Linux Installation
 
-1. Download the latest linux zboxcli archive release from [here](https://github.com/0chain/zboxcli/releases/latest).
+1. Download the latest linux zboxcli archive release.
+```
+curl https://github.com/0chain/zboxcli/releases/download/v1.10.0/zbox-linux.tar.gz
+```
 2. Open terminal and extract the downloaded archive to a specified directory using the command below.
 
 ```
@@ -63,7 +66,10 @@ Available Commands:
 
 ### macOS Installation
 
-1. Download the latest mac zboxcli archive release from [here](https://github.com/0chain/zboxcli/releases/latest).
+1. Download the latest mac zboxcli archive release.
+```
+curl https://github.com/0chain/zboxcli/releases/download/v1.10.0/zbox-macos.tar.gz
+```
 2. Open terminal and extract the downloaded archive to a directory using the command below:
 
 ```
