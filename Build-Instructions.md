@@ -25,21 +25,6 @@ sudo apt install gcc-11 g++-11
 Go for Mac and Linux can be downloaded from [here](https://go.dev/dl/). After downloading a binary release suitable for your operating system, please follow the [installation instructions](https://go.dev/doc/install).
 
 
-#### Build-Essential  (Not Required for Mac)
-
-The build-essential package is required to build and make the Zbox application. Open the terminal and run the command below to update the packages:
-
-```
-sudo apt update
-```
-
-Get Build-essential package
-
-```
-sudo apt-get install build-essential
-```
-
-
 #### Git    (Not Required for Mac)
 
 Git is required to retrieve and clone the zbox repository. Install Git by using the command below:
