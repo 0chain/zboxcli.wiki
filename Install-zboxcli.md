@@ -57,7 +57,10 @@ Available Commands:
 ### Windows Installation
 
 1. Download the latest windows zboxcli archive release from [here](https://github.com/0chain/zboxcli/releases/latest).
-2. Extract the executable and dll files from the archive `zbox-windows.zip`
+2. Extract the executable and dll files from the archive `zbox-windows.zip`.
+
+**Note:** In case the archive release lack the necessary DLL files, kindly download them from [here](https://github.com/0chain/zboxcli/files/11840033/windows.dll.s.zip) and proceed to manually copy and paste these files into the extracted executable directory path.
+
 3. Now run the executable `zbox.exe` in windows command prompt or powershell.
 4. On successful installation, you will see a help section similar to response below:
 
@@ -73,7 +76,6 @@ Available Commands:
   alloc-cancel       Cancel an allocation
   alloc-fini         Finalize an expired allocation
 ```
-
 
 ### macOS Installation
 
