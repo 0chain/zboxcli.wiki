@@ -54,7 +54,7 @@ Available Commands:
   alloc-cancel       Cancel an allocation
 ```
 
-### Windows Installation(Tested on Windows 11)
+### Windows Installation
 
 1. Download the latest windows zboxcli archive release from [here](https://github.com/0chain/zboxcli/releases/latest).
 2. Extract the executable and dll files from the archive `zbox-windows.zip`
