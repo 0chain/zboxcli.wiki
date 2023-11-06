@@ -6,7 +6,18 @@ Get started with the installation steps described below.
 - [Windows Installation](https://github.com/0chain/zboxcli/wiki/Install-zboxcli#windows-installation)
 
 
-### Linux Installation
+### Linux Installation(Ubuntu 20.04 or newer )
+
+Note: zbox binaries are designed to function optimally with gcc 11 as the default compiler. Notably, Ubuntu 22 is equipped with gcc 11 by default. However, Ubuntu 20 initially comes with gcc 9. To upgrade the gcc version, execute the following commands:
+
+```
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt update
+sudo apt install build-essential
+sudo apt install gcc-11 g++-11
+```
+
+
 
 1. Download the latest linux zboxcli archive release.
 ```
@@ -43,7 +54,7 @@ Available Commands:
   alloc-cancel       Cancel an allocation
 ```
 
-### Windows Installation
+### Windows Installation(Tested on Windows 11)
 
 1. Download the latest windows zboxcli archive release from [here](https://github.com/0chain/zboxcli/releases/latest).
 2. Extract the executable and dll files from the archive `zbox-windows.zip`
