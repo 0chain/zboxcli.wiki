@@ -41,31 +41,3 @@ query_sleep_time: 5
 Zbox connects to the Züs network using the `block_worker` field. These network details are automatically fetched from the blockWorker's network API. Preferred Blobbers are also present which you can uncomment for using specified storage providers for handling your files.
 
 
-
-
-
-### Use custom miner/sharder
-
-A ./zcn folder is created specifically for storing configuration files used by zboxcli. Below is a sample network configuration file.
-
-```
-  ---
-  block_worker: https://demo.zus.network/dns
-  signature_scheme: bls0chain
-  min_submit: 50 # in percentage
-  min_confirmation: 50 # in percentage
-  confirmation_chain_length: 3
-```
-A blockWorker is used to connect to the network instead of giving network details directly, It will fetch the network details automatically from the blockWorker's network API. By default it will use the miner/sharder values which it will get using the `block_worker_url/network`. In case you want to override those values and give custom miner/sharder to use, You have to create a `network.yaml` in your ~/.zcn (config) folder and paste the miner/sharder values in format below.
-
-```
-miners:
-  - http://localhost:7071
-  - http://localhost:7072
-  - http://localhost:7073
-sharders:
-  - http://localhost:7171
-```
-
-**Note:** This is helpful for the users deploying a test Züs network locally. Instructions are available [here](https://github.com/0chain/0chain#table-of-contents). 
-
