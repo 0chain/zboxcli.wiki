@@ -6,7 +6,7 @@ Get started with the installation steps described below.
 - [Windows Installation](https://github.com/0chain/zboxcli/wiki/Install-zboxcli#windows-installation)
 
 
-### Linux Installation(Ubuntu 20.04 or newer )
+### Linux Installation
 
 **Note:** zbox binaries are designed to function optimally with gcc 11 as the default compiler. Notably, Ubuntu 22 is equipped with gcc 11 by default. However, Ubuntu 20 initially comes with gcc 9. To upgrade the gcc version, execute the following commands:
 
