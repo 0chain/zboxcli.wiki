@@ -11,6 +11,15 @@ To properly build components, you must have a machine with the following require
 
 ### Prerequisites
 
+Note: zbox binaries are designed to function optimally with gcc 11 as the default compiler. Notably, Ubuntu 22 is equipped with gcc 11 by default. However, Ubuntu 20 initially comes with gcc 9. To upgrade the gcc version, execute the following commands:
+
+```
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt update
+sudo apt install build-essential
+sudo apt install gcc-11 g++-11
+```
+
 #### Go 
 
 Go for Mac and Linux can be downloaded from [here](https://go.dev/dl/). After downloading a binary release suitable for your operating system, please follow the [installation instructions](https://go.dev/doc/install).
