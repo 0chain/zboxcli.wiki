@@ -1,4 +1,4 @@
-The config.yaml file and all the other zbox component information will be stored in a `.zcn` folder located in the home directory of the file system.
+The config.yaml file and all the other Züs related information will be stored in a `.zcn` folder located in the home directory of the file system.
 
 1. Open terminal and make a new .zcn folder in the home linux and mac directory using the command below:
 
